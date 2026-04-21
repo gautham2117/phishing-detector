@@ -15,7 +15,7 @@ werkzeug==3.0.3
 # Email parsing
 mail-parser==3.15.0
 beautifulsoup4==4.12.3
-lxml==5.2.2
+lxml==6.1.0
 
 # URL / domain intelligence
 python-whois==0.9.4
