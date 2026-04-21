@@ -57,7 +57,7 @@ reportlab==4.2.2
 fpdf2==2.7.9
 
 # Utilities
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 pydantic==2.7.4
 tqdm==4.66.4
 colorlog==6.8.2
